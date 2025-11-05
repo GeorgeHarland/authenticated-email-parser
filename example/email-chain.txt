@@ -1,0 +1,59 @@
+From: alice.johnson@company.com
+To: bob.smith@company.com
+Subject: Project Status Update
+Date: Mon, 15 Jan 2024 09:30:00 -0800
+
+Hi Bob,
+
+I wanted to give you a quick update on the Q1 project timeline. We've completed the initial research phase and are moving into development.
+
+Key milestones:
+- Research phase: Completed ✓
+- Design mockups: In progress
+- Development: Starting next week
+- Testing: Scheduled for March
+
+Let me know if you have any questions or concerns.
+
+Best regards,
+Alice Johnson
+Project Manager
+
+-----Original Message-----
+From: bob.smith@company.com
+To: alice.johnson@company.com
+Subject: RE: Project Status Update
+Date: Mon, 15 Jan 2024 14:45:00 -0800
+
+Hi Alice,
+
+Thanks for the update! This looks great. I have a couple of questions:
+
+1. Do we have the final designs approved by the client?
+2. What's our backup plan if development runs over schedule?
+3. Should we schedule a team meeting to discuss resources?
+
+I'm available Tuesday-Thursday this week if you want to chat.
+
+Bob Smith
+Development Lead
+
+-----Original Message-----
+From: alice.johnson@company.com
+To: bob.smith@company.com
+Cc: sarah.chen@company.com
+Subject: RE: Project Status Update
+Date: Tue, 16 Jan 2024 08:15:00 -0800
+
+Hi Bob,
+
+Great questions! Here are the answers:
+
+1. Client approval is pending - should have it by Wednesday
+2. We have 2-week buffer built into the timeline
+3. Yes, let's meet Thursday at 2 PM - I'll send a calendar invite
+
+I've CC'd Sarah from design team so she's in the loop.
+
+Thanks!
+Alice
