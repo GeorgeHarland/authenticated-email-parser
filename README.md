@@ -34,7 +34,7 @@ Backend: http://localhost:3001
 #### Limitations and future improvements
 
 - File format - Could support more email formats (.eml, .msg)
-- Storage - In-memory only, a database like sqlite should be added
+- Storage - In-memory only, a document databse would suit the email storage
 - Email parsing - Could be iteratively improved on
 - Search/filters, and similar UI improvements
 - Strict passwords
